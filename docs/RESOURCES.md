@@ -275,4 +275,3 @@ sources inspected during the earlier work.
 8. [San Francisco verification](../native/docs/san-francisco-verification.md).
 9. [Codebase cleanup verification](../native/docs/cleanup-verification.md).
 10. Current asset provenance records in section 2 and source/evidence limitations in sections 1, 3 and 5.
-
