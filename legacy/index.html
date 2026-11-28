@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Classic Poptropica — Early Poptropica reference</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/src/runtime/styles.css">
+</head>
+<body>
+  <header>
+    <span>Classic Poptropica <small>Early Poptropica reference</small></span>
+    <nav aria-label="Player tools">
+      <button id="fullscreen" type="button">Full screen</button>
+      <details id="save-tools">
+        <summary>Save tools</summary>
+        <div class="tools-panel">
+          <button id="backup" type="button">Back up progress</button>
+          <button id="view-backup" type="button">View backup</button>
+          <textarea id="backup-text" aria-label="Progress backup JSON" rows="6" readonly hidden></textarea>
+          <label class="file-label" for="restore">Restore backup</label>
+          <input id="restore" type="file" accept="application/json,.json">
+          <button id="restart" type="button">Reload player</button>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <main id="game" aria-label="Original Poptropica game"></main>
+  <footer><span id="status" role="status">Loading the preserved game…</span></footer>
+  <!-- legacy-launch -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "source": "library/content/www.poptropica.com/char.swf",
+  "sourceSha256": "cc47d6e30387483ee2d0b7b5f8e9333b517ec263934b4cf7858e5f0f63058ffa",
+  "sourceArchive": {
+    "url": "https://archive.org/download/poptropica-gamezips/AS2/83e1b5e7-4282-4bbd-868e-dcfa965e4abf.zip",
+    "sha256": "9d17bce55743ccef694f6ebb92ade30bfae17073ef1b6c12463e5e66186cc1cd"
+  },
+  "output": "compat/char.swf",
+  "sha256": "def979af717e0ff1887fb0b3ca929a5fba89ecc10ca7340d1deea3e2926b9064",
+  "method": "JPEXS AS1/2 pcode reassembly; one navigation call substitution",
+  "tool": "JPEXS 26.5.0",
+  "change": "doNewSceneLoad AS2 branch: MovieClip.getURL POST to ExternalInterface POSTToBase(room,island,gameplay)",
+  "scope": "Navigation compatibility only; original library untouched; no quest/save flags changed",
+  "structureValidation": {
+    "tags": 945,
+    "changedTagIndex": 12,
+    "changedTagCode": 12,
+    "otherTagBodiesUnchanged": true
+  },
+  "runtimeValidation": "2026-11-26 local isolated 127.0.0.1: fresh Super Ghost entry and avatar/room reload observed; original City2 GO RIGHT produced POST /base.php and loaded Jamestown; original well click loaded Balance, with rope descent/swimming observed. UI restore of a prior village export and subsequent root reload retained Jamestown/avatar. See tests/reference/early-poptropica-super-ghost.session.json. Full quest, quest-state persistence/restoration, and hosted checks remain unverified."
+}

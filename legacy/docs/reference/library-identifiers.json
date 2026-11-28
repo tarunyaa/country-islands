@@ -1,0 +1,124 @@
+{
+  "status": "source-derived, not gameplay-observed",
+  "recordedOn": "2026-11-26",
+  "source": {
+    "path": "library/content/www.poptropica.com/framework/data/config.xml",
+    "sha256": "834a3a644f3809e4e941b19de968a3894842884c8a05e02920c3cfd2899141ec",
+    "element": "framework_config/islands/island[name=Early]"
+  },
+  "island": {
+    "id": "Early",
+    "mainSceneId": "City2",
+    "displayName": "Early Poptropica Island",
+    "medallionItemId": "1001",
+    "configInitialCoordinates": "897,560",
+    "coordinatesMeaningMeasured": false
+  },
+  "sceneFiles": [
+    {
+      "stem": "sceneAdGroundH",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneAdGroundH.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneAdSkyH",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneAdSkyH.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneAdUnderH",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneAdUnderH.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneArcade",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneArcade.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneBalance",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneBalance.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneCity",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneCity.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneCity2",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneCity2.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneCommon",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneCommon.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneDark",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneDark.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneGarden",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneGarden.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneGiant",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneGiant.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneGraveyard",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneGraveyard.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneJamestown",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneJamestown.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "sceneMuseum",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/sceneMuseum.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    },
+    {
+      "stem": "scenePit",
+      "path": "library/content/www.poptropica.com/scenes/islandEarly/scenePit.swf",
+      "humanLabel": null,
+      "mappingStatus": "File presence verified only; inspect script/visible runtime before assigning guide label."
+    }
+  ],
+  "unresolved": {
+    "questItemIds": null,
+    "npcIds": null,
+    "questFlagNames": null,
+    "saveCallbacks": null,
+    "roomLabelMapping": null
+  },
+  "archive": {
+    "source": {
+      "url": "https://archive.org/download/poptropica-gamezips/AS2/83e1b5e7-4282-4bbd-868e-dcfa965e4abf.zip",
+      "identifier": "poptropica-gamezips",
+      "guide": "https://flashpointarchive.org/datahub/Legacy_Poptropica_Support"
+    },
+    "sha256": "9d17bce55743ccef694f6ebb92ade30bfae17073ef1b6c12463e5e66186cc1cd"
+  }
+}

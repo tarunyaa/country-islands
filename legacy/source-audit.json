@@ -1,0 +1,104 @@
+{
+  "recordedOn": "2026-11-26",
+  "stage": "original-as2-browser-baseline",
+  "status": "local-navigation-and-guest-restore-smoke-observed",
+  "target": {
+    "engine": "AS2",
+    "island": "Early Poptropica",
+    "preservedBuild": "Flashpoint AS2 May2023 GameZIP",
+    "entryPoint": "framework.swf",
+    "launchParameters": {
+      "desc": "City2",
+      "island": "Early",
+      "startup_path": "gameplay",
+      "state": "return_user_standard"
+    },
+    "ruffleVersion": "0.8.0"
+  },
+  "existingPartialAssets": {
+    "temporarySourceDirectory": "/private/tmp/poptropica-reference-assets",
+    "scope": "Character parts and UI only; not a complete AS2 game library",
+    "canBootOriginalIsland": false
+  },
+  "candidateArchive": {
+    "identifier": "poptropica-gamezips",
+    "metadataUrl": "https://archive.org/metadata/poptropica-gamezips",
+    "sourceGuide": "https://flashpointarchive.org/datahub/Legacy_Poptropica_Support",
+    "filename": "AS2/83e1b5e7-4282-4bbd-868e-dcfa965e4abf.zip",
+    "downloadUrl": "https://archive.org/download/poptropica-gamezips/AS2/83e1b5e7-4282-4bbd-868e-dcfa965e4abf.zip",
+    "sizeBytesFromMetadata": 218834123,
+    "md5FromMetadata": "ae2c424a2e38396636248a87f9eed0f1",
+    "sha1FromMetadata": "042481d98e11d1c3aa4352f47fb6edc0687a6290",
+    "localSha256": "9d17bce55743ccef694f6ebb92ade30bfae17073ef1b6c12463e5e66186cc1cd",
+    "downloaded": true,
+    "contentsInspected": true
+  },
+  "nextSteps": [
+    "Complete the original Early Poptropica quest and persistence checks."
+  ],
+  "verification": {
+    "titleAndCreatorObserved": true,
+    "freshIslandEntryObserved": true,
+    "profile": "Super Ghost, isolated 127.0.0.1 test origin",
+    "entryEvidence": "docs/reference/evidence/early-city2-super-ghost.jpg",
+    "sessionEvidence": "tests/reference/early-poptropica-super-ghost.session.json",
+    "appearanceObserved": "Medium brown skin, orange hair, yellow/red striped shirt, gray pants retained on first Early/City2 entry; no recovery warning observed.",
+    "movementAndCameraObserved": true,
+    "avatarAndRoomReloadObserved": true,
+    "reloadScope": "Clean-root reload retained Super Ghost in City2; restore of a prior UI-exported village backup and subsequent root reload retained Jamestown and avatar appearance. Quest inventory/completion state unverified.",
+    "nativePostFieldsObserved": [
+      "room",
+      "island",
+      "startup_path"
+    ],
+    "roomTransitionObserved": "Native click on original City2 GO RIGHT produced POST /base.php and loaded Early/Jamestown village.",
+    "roomTransitionEvidence": "docs/reference/evidence/early-jamestown-super-ghost.jpg",
+    "laterUiExportLastSceneObserved": {
+      "island": "Early",
+      "scene": "Jamestown"
+    },
+    "firstSettlerDialogueObserved": "Original NPC click caused automatic approach/camera movement and a welcome speech bubble; all three quest requests remain unverified.",
+    "inventoryUiObserved": "Original empty inventory panel opens and closes; quest-item collection/use unverified.",
+    "navigationCompatibility": "compat/char.manifest.json",
+    "saveCompatibility": "docs/SAVE-COMPAT.md",
+    "fullQuest": "pending",
+    "persistence": "guest appearance/room restore and reload smoke pass; quest-state persistence pending",
+    "privateUiExport": "evidence/private/super-ghost-working.json and super-ghost-village.json are ignored/private; village export restored through UI for appearance/room only",
+    "saveLimitation": "Original new-character readiness is committed on the first island entry; reload at the world map can report no saved data.",
+    "guestBackupRestoreObserved": {
+      "status": "guest-appearance-and-room-smoke-pass",
+      "sourceArtifact": "evidence/private/super-ghost-village.json",
+      "method": "Visible Restore backup file chooser",
+      "uiStatus": "Backup restored",
+      "room": "Jamestown",
+      "evidence": "docs/reference/evidence/early-local-restore-jamestown.jpg",
+      "subsequentRootReloadPassed": true,
+      "questItemOrCompletionStateCompared": false,
+      "reloadEvidence": "docs/reference/evidence/early-local-restore-reload.jpg"
+    },
+    "wellTraversalObserved": "Native well click loaded Early/Balance; rope descent and swimming observed; no item pickup or measured jump-parity proof.",
+    "recordingEnvironment": {
+      "browser": "Codex In-app Browser",
+      "exactChromiumVersion": null,
+      "origin": "http://127.0.0.1:4174",
+      "viewportCssPixels": {
+        "width": 586,
+        "height": 863
+      },
+      "audio": "Unmuted through original Ruffle overlay"
+    },
+    "privateHostReplacement": {
+      "appVersion": "fc56e7215c21b4b5",
+      "observedFailure": "Private hosted service-worker script request returned 401 and blocked startup.",
+      "localServer": "Plain Python static server at http://127.0.0.1:4175",
+      "titleObserved": true,
+      "directJamestownLaunchObserved": true,
+      "nativeExitObserved": "Jamestown left exit navigated with a root GET through AdGroundH to City2.",
+      "canonicalRoomReloadObserved": true,
+      "reloadEvidence": "docs/reference/evidence/early-static-query-reload.png",
+      "testsPassed": 35,
+      "privateHostedStartup": "pending publication/browser verification",
+      "scope": "Default local avatar only; no backup-restore or quest-state regression claimed."
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "purpose": "Private native classic shell; selected AS2 map, blimp, logo and loading artwork, plus previously extracted matching HUD controls. No SWF execution.",
+  "extractor": {
+    "name": "JPEXS Free Flash Decompiler",
+    "version": "26.5.0",
+    "source": "https://github.com/jindrapetrik/jpexs-decompiler/releases/tag/version26.5.0",
+    "runtime": "Temurin JRE 21.0.13.1+2, temporary /private/tmp installation"
+  },
+  "commands": [
+    "java -Djava.awt.headless=true -jar ffdec.jar -selectid 8,17,145,208 -format sprite:svg -export sprite OUTPUT popups/travelmap.swf",
+    "java -Djava.awt.headless=true -jar ffdec.jar -selectid 85,113 -format sprite:svg -export sprite OUTPUT framework.swf",
+    "java -Djava.awt.headless=true -jar ffdec.jar -selectid 183 -format shape:svg -export shape OUTPUT scenes/islandEarly/sceneCity2.swf"
+  ],
+  "license_status": "Original-game artwork; previous private-use scope and unresolved distribution rights retained.",
+  "entries": [
+    {
+      "file": "logo.svg",
+      "source_swf": "framework.swf",
+      "source_swf_sha256": "f02e300deb3917f56b863a30a2609d84403e84311e3c8e1a55bda6f2bfcb3774",
+      "exported_symbol": "DefineSprite_85 frame1",
+      "modifications": "Original SVG geometry, no redraw. Added an explicit SVG viewBox matching the exported viewport.",
+      "width": 189.0,
+      "height": 47.55,
+      "sha256": "987c90fac9f0db705763347f6a29bcf0c9b937909cc2d03af0c6f8d3847ac30f",
+      "source_family": "preserved-classic-AS2"
+    },
+    {
+      "file": "loading.svg",
+      "source_swf": "framework.swf",
+      "source_swf_sha256": "f02e300deb3917f56b863a30a2609d84403e84311e3c8e1a55bda6f2bfcb3774",
+      "exported_symbol": "DefineSprite_113 frame1",
+      "modifications": "Original SVG geometry, no redraw. Added an explicit SVG viewBox matching the exported viewport.",
+      "width": 246.95,
+      "height": 161.95,
+      "sha256": "094daecc74b5cd3c2097ab624dd9ee62e6fdabc3d99f04de89c6aa221b06be00",
+      "source_family": "preserved-classic-AS2"
+    },
+    {
+      "file": "blimp.svg",
+      "source_swf": "scenes/islandEarly/sceneCity2.swf",
+      "source_swf_sha256": "abed7786d57dbff6f8d0ebecbc87bcf412b05475974f5a925f4b367e1f679b02",
+      "exported_symbol": "DefineShape4_183",
+      "modifications": "Original SVG geometry, no redraw. Added an explicit SVG viewBox matching the exported viewport.",
+      "width": 695.45,
+      "height": 530.95,
+      "sha256": "21ab815fc0d4f62e138951655d2f9659895d94bdbfbfc19935e8816cc9befc9e",
+      "source_family": "preserved-classic-AS2"
+    },
+    {
+      "file": "map-blimp.svg",
+      "source_swf": "popups/travelmap.swf",
+      "source_swf_sha256": "f4b704bb45d6c4862caf04291431b3c288f3c2b93f8da1daf907a007924585b8",
+      "exported_symbol": "DefineSprite_208 frame1",
+      "modifications": "Original SVG geometry, no redraw. Added an explicit SVG viewBox matching the exported viewport.",
+      "width": 60.6,
+      "height": 83.9,
+      "sha256": "2f9115a855268d4880200f465c5c2422f533fa500f881e2634e6c328d1f4f023",
+      "source_family": "preserved-classic-AS2"
+    },
+    {
+      "file": "early-island.svg",
+      "source_swf": "popups/travelmap.swf",
+      "source_swf_sha256": "f4b704bb45d6c4862caf04291431b3c288f3c2b93f8da1daf907a007924585b8",
+      "exported_symbol": "DefineSprite_145 frame1",
+      "modifications": "Original SVG geometry, no redraw. Added an explicit SVG viewBox matching the exported viewport.",
+      "width": 179.8,
+      "height": 182.15,
+      "sha256": "4cc32d34832e59193e9ac8aa8a368f6839ba7ac94a6bc24ad7aceafc01fd3177",
+      "source_family": "preserved-classic-AS2"
+    },
+    {
+      "file": "map-background.svg",
+      "source_swf": "popups/travelmap.swf",
+      "source_swf_sha256": "f4b704bb45d6c4862caf04291431b3c288f3c2b93f8da1daf907a007924585b8",
+      "exported_symbol": "DefineSprite_17 frame1",
+      "modifications": "Parchment background only; no islands or hotspots. Cropped viewport to first800x442 units; original vectors unchanged.",
+      "width": 800,
+      "height": 442,
+      "sha256": "9fc235b0ed37db25827714566327a42b08f4800a6327e7cf40a7d0815699e360",
+      "source_family": "preserved-classic-AS2"
+    },
+    {
+      "file": "hud-map.svg",
+      "source_swf": "ui__hud__hud.swf",
+      "exported_part": "sprites/DefineSprite_60/1.svg",
+      "source_url": "https://gitlab.com/sunrisemmos/poptropica/assets/-/blob/7809b10c4dd14b9e5719b20ccacab3e6eaa191cd/pop.sunrise.games/game/assets/ui/hud/hud.swf",
+      "source_commit": "7809b10c4dd14b9e5719b20ccacab3e6eaa191cd",
+      "source_swf_sha256": "355a5f19482071fa27e6ffea58d3c3fe3c9724de438e87882a1f04dc6d1fef1f",
+      "modifications": "Native first-frame HUD symbol. Removed invisible hit area and optional animated glint; viewport will be alpha-cropped.",
+      "license_status": "unresolved-original-game-asset",
+      "usage": "private prototype authorized by user; release review pending",
+      "svg_sha256": "8faa4a8e1059d85a88db8752f90ddb0c5f72acdc73df288e42d597d92cb07890",
+      "png_file": "hud-map.png",
+      "png_sha256": "e8e542b713ef3fdfc74e656facb690fe8d17e8da99679ec37a0cc5955c2a2acb",
+      "png_scale": 3,
+      "source_family": "earlier-AS3-Sunrise-vector-export",
+      "sha256": "8faa4a8e1059d85a88db8752f90ddb0c5f72acdc73df288e42d597d92cb07890",
+      "copied_from": "earth-poptropica/public/assets/legacy/hud-map.svg",
+      "relocated_source": "archive/earth-prototype/public/assets/legacy/hud-map.svg"
+    },
+    {
+      "file": "hud-inventory.svg",
+      "source_swf": "ui__hud__hud.swf",
+      "exported_part": "sprites/DefineSprite_45/1.svg",
+      "source_url": "https://gitlab.com/sunrisemmos/poptropica/assets/-/blob/7809b10c4dd14b9e5719b20ccacab3e6eaa191cd/pop.sunrise.games/game/assets/ui/hud/hud.swf",
+      "source_commit": "7809b10c4dd14b9e5719b20ccacab3e6eaa191cd",
+      "source_swf_sha256": "355a5f19482071fa27e6ffea58d3c3fe3c9724de438e87882a1f04dc6d1fef1f",
+      "modifications": "Native first-frame HUD symbol. Removed invisible hit area and optional animated glint; viewport will be alpha-cropped.",
+      "license_status": "unresolved-original-game-asset",
+      "usage": "private prototype authorized by user; release review pending",
+      "svg_sha256": "235a28506b059b3ae8a7a294363f2e8aa2cae1a4212444f503c5fd965a82a628",
+      "png_file": "hud-inventory.png",
+      "png_sha256": "6930c53e907b34bd04d017c546c0f9e1105921e64f4e2e176635ec9423bc5266",
+      "png_scale": 3,
+      "source_family": "earlier-AS3-Sunrise-vector-export",
+      "sha256": "235a28506b059b3ae8a7a294363f2e8aa2cae1a4212444f503c5fd965a82a628",
+      "copied_from": "earth-poptropica/public/assets/legacy/hud-inventory.svg",
+      "relocated_source": "archive/earth-prototype/public/assets/legacy/hud-inventory.svg"
+    },
+    {
+      "file": "hud-save.svg",
+      "source_swf": "ui__hud__hud.swf",
+      "exported_part": "sprites/DefineSprite_21/1.svg",
+      "source_url": "https://gitlab.com/sunrisemmos/poptropica/assets/-/blob/7809b10c4dd14b9e5719b20ccacab3e6eaa191cd/pop.sunrise.games/game/assets/ui/hud/hud.swf",
+      "source_commit": "7809b10c4dd14b9e5719b20ccacab3e6eaa191cd",
+      "source_swf_sha256": "355a5f19482071fa27e6ffea58d3c3fe3c9724de438e87882a1f04dc6d1fef1f",
+      "modifications": "Native first-frame HUD symbol. Removed invisible hit area and optional animated glint; viewport will be alpha-cropped.",
+      "license_status": "unresolved-original-game-asset",
+      "usage": "private prototype authorized by user; release review pending",
+      "svg_sha256": "da29b4bca6107f99b8558e41e02def83d07d4e9d10f4ed8a8486234b3f7e943f",
+      "png_file": "hud-save.png",
+      "png_sha256": "cc0ad4641e8ae3676304b5d515502e5ae7bfbabb93d0becf6ccacc989723ebf1",
+      "png_scale": 3,
+      "source_family": "earlier-AS3-Sunrise-vector-export",
+      "sha256": "da29b4bca6107f99b8558e41e02def83d07d4e9d10f4ed8a8486234b3f7e943f",
+      "copied_from": "earth-poptropica/public/assets/legacy/hud-save.svg",
+      "relocated_source": "archive/earth-prototype/public/assets/legacy/hud-save.svg"
+    },
+    {
+      "file": "font.ttf",
+      "source_swf": "ui__elements__speechBubble.swf",
+      "exported_part": "DefineFont3 5: CreativeBlock BB",
+      "source_url": "https://gitlab.com/sunrisemmos/poptropica/assets/-/blob/7809b10c4dd14b9e5719b20ccacab3e6eaa191cd/pop.sunrise.games/game/assets/ui/elements/speechBubble.swf",
+      "modifications": "Embedded TrueType subset exported with FFDec; glyph geometry unchanged. Includes ASCII.",
+      "sha256": "d3ccfda248188260d9e5650dd6aa15b46bbdfbf71f946ebc6e30a5ba16d85aea",
+      "license_status": "unresolved-original-game-asset",
+      "usage": "user-authorized private prototype; release review pending",
+      "source_family": "earlier-AS3-Sunrise-embedded-font",
+      "copied_from": "earth-poptropica/public/assets/legacy/creativeblock-bb.ttf",
+      "relocated_source": "archive/earth-prototype/public/assets/legacy/creativeblock-bb.ttf"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+.derived/
+evidence/private/
+.env
+.env.*
+logs/
+!.env.example

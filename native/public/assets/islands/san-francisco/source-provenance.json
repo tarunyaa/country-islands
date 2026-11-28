@@ -1,0 +1,50 @@
+{
+  "created": "2026-11-27",
+  "scope": "One San Francisco landing street and world-map thumbnail for visual review; no other SF rooms are approved in this asset pass.",
+  "method": "Native SVG display-list composition using preserved Early Poptropica vector paths and newly drawn landmark paths in the same palette; no SWF runtime.",
+  "inputs": {
+    "public/assets/city2/background.svg": "f1945da5623c432f6472501a5462f2fbe15dc0bccc3fabc3871de13567d148d4",
+    "public/assets/city2/backdrop.svg": "5f144bcad09863fb71b7b952f9444625fcf1e10f2213e1ddddc6ed67ec08b02c"
+  },
+  "reusedSourceArt": {
+    "waterfront": [
+      "City2 backdrop cloud/sky/hill display list",
+      "City2 museum curved facade and arcade window/light facade, cropped with original signs covered",
+      "City2 pavement display list with unused portal/manhole markings covered",
+      "City2 grass symbol p0_sprite0, original path registration retained"
+    ],
+    "mapIsland": "See map-island-provenance.json for the map thumbnail source and composition."
+  },
+  "newArt": [
+    "Ferry Building facade, clock tower, clock face, roof and flag",
+    "Sign lettering and directional sign paths"
+  ],
+  "palette": {
+    "sky": "#139ffe",
+    "farBlue": "#0285db",
+    "deepBlue": "#0375c0",
+    "concrete": [
+      "#e0e0e0",
+      "#cccccc",
+      "#bababa",
+      "#9b9b9b"
+    ],
+    "materialOutlines": [
+      "#888888",
+      "#666666",
+      "#7a441d"
+    ]
+  },
+  "dimensions": [
+    1280,
+    640
+  ],
+  "floorY": 560,
+  "rights": "Contains derived original Poptropica artwork from the preserved local source library. No independent reuse license is asserted; this is the user-authorized private prototype.",
+  "notes": [
+    "Blimp and NPCs are separate native assets.",
+    "Prior thick-outline illustration set is not used.",
+    "The landmark paths are new drawings, not recovered original San Francisco art.",
+    "Visual review is required; no claim of completed gameplay or full classic fidelity is made."
+  ]
+}

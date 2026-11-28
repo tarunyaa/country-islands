@@ -1,0 +1,17 @@
+{
+  "name": "classic-island-baseline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@ruffle-rs/ruffle": "0.8.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

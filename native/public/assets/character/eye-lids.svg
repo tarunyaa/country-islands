@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="67.0" width="133.1" viewBox="-71.95 -0.0 133.1 67.0">
+  <g transform="matrix(1 0 0 1 0 0)">
+    <use height="66.9" id="skinShape" transform="matrix(1.0879, 0.0, 0.0, 1.0, -5.4, 35.25)" width="122.35" xlink:href="#sprite0" />
+    <use height="10.0" id="skinLine" transform="matrix(1.0, 0.0, 0.0, 1.0, -5.4, 63.05)" width="133.1" xlink:href="#sprite1" />
+    </g>
+  <defs>
+    <g id="sprite0">
+      <use height="64.4" transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)" width="122.35" xlink:href="#shape0" />
+    </g>
+    <g id="shape0">
+      <path d="M61.2 29.15 L-61.15 29.15 -61.15 -35.25 61.2 -35.25 61.2 29.15" fill="#ffcc99" fill-rule="evenodd" stroke="none" />
+    </g>
+    <g id="sprite1">
+      <use height="2.75" transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)" width="133.1" xlink:href="#shape1" />
+    </g>
+    <g id="shape1">
+      <path d="M66.55 1.4 L-66.55 1.4 -66.55 -1.35 66.55 -1.35 66.55 1.4" fill="#000000" fill-opacity="0.49803922" fill-rule="evenodd" stroke="none" />
+    </g>
+    <g id="sprite2">
+      <use height="64.4" transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)" width="122.35" xlink:href="#shape2" />
+    </g>
+    <g id="shape2">
+      <path d="M61.2 29.15 L-61.15 29.15 -61.15 -35.25 61.2 -35.25 61.2 29.15" fill="#ff0000" fill-opacity="0.0" fill-rule="evenodd" stroke="none" />
+    </g>
+    <g id="sprite3">
+      <use height="64.4" transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)" width="122.35" xlink:href="#shape3" />
+    </g>
+    <g id="shape3">
+      <path d="M61.2 29.15 L-61.15 29.15 -61.15 -35.25 61.2 -35.25 61.2 29.15" fill="#333333" fill-rule="evenodd" stroke="none" />
+    </g>
+  </defs>
+</svg>

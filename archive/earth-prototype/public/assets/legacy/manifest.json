@@ -1,0 +1,15 @@
+{
+  "retrieved": "2026-11-26",
+  "assets": [
+    {
+      "path": "poptropica-logo.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Poptropica_Logo.svg",
+      "descriptionPage": "https://commons.wikimedia.org/wiki/File:Poptropica_Logo.svg",
+      "originalSource": "https://www.poptropica.com/books/ScavengerHunt_US.pdf",
+      "attribution": "Poptropica; SVG extraction by Yeeno via Wikimedia Commons",
+      "sourceLabel": "PD-textlogo; trademark restrictions noted by source",
+      "use": "Private unofficial prototype, title/loading wordmark",
+      "sha256": "fdfe5cc9162081f117d22ca10d2dfc5358feac192620b60d00a27c3667100499"
+    }
+  ]
+}

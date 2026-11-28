@@ -1,0 +1,75 @@
+{
+  "schema": "native-adventure-assets/v1",
+  "tool": "JPEXS FFDec 26.5.0",
+  "ffdecSha256": "f487c2defa90ede85b326edf39a5c51be59c6217f5efd9979c5394b7aa073b73",
+  "sourceMapSha256": "c25cb734f466f8bbe183ca05bc4586fa47d8934ca1e1198519488dd54c6289e9",
+  "sources": [
+    {
+      "path": "scenes/islandEarly/sceneMuseum.swf",
+      "sha256": "c44b7921f9ca19c8935b25450d5bae517b52275a8e5b91edb08dad620d738fb6"
+    },
+    {
+      "path": "scenes/islandEarly/sceneJamestown.swf",
+      "sha256": "57e0b57237948acaf37c6d6cd96e7d2922fa41b0c61b1fddb94f3593afe804c7"
+    },
+    {
+      "path": "scenes/islandEarly/scenePit.swf",
+      "sha256": "4b28bec815bd9ec39dbdf3489dc4dc738a92363bae4ead5988ff99e9916e3912"
+    },
+    {
+      "path": "items/item6.swf",
+      "sha256": "2ec7b7ca6a4a5ebe7926989a41c71f7565e0ac1bc32751be242a54bf7cfea65d"
+    }
+  ],
+  "geometry": {
+    "Museum": {
+      "sceneSprite": 93,
+      "staticPlatforms": 2,
+      "frozenMovingPlatforms": [],
+      "walls": 2,
+      "ropes": 0,
+      "omittedHandlers": []
+    },
+    "Jamestown": {
+      "sceneSprite": 124,
+      "staticPlatforms": 41,
+      "frozenMovingPlatforms": [],
+      "walls": 6,
+      "ropes": 3,
+      "omittedHandlers": []
+    },
+    "Pit": {
+      "sceneSprite": 71,
+      "staticPlatforms": 16,
+      "frozenMovingPlatforms": [
+        "depth-1271",
+        "depth-1274"
+      ],
+      "walls": 3,
+      "ropes": 3,
+      "omittedHandlers": [
+        "ceilingHit",
+        "enemyHit",
+        "itemHit"
+      ]
+    }
+  },
+  "assets": {
+    "jamestown-backdrop.svg": "e1ae6f009fc9cb6a23bf1ff223547fd10c30ec21a43dd49cc776d002255623f3",
+    "jamestown-background.svg": "be5d052714eb6176c41316b197c1e8a3ea8e2dab17b6e1b2dbf397af00c52272",
+    "jamestown-foreground.svg": "6e028c844bfd64a27419d359e27dc308bb949db5e80fc367d950360bb838e06d",
+    "museum-background.svg": "b712de8de40dd1054547f5f9d4964c6a80ffa3e4c323ccbcbd76d5ac8f6d3dbf",
+    "museum-guide.svg": "bac3798c07c070fe37b423733a67a8fa39986c4f7d2875b0a33210d7b45748bd",
+    "pig-item-icon.svg": "548747066622c5745896e87516771062b65ca5edf6a530811c587830678d371b",
+    "pig-owner.svg": "6bec0bb01a35b5a9fe02f4dcf90849f448ae530c546a6c5d2afceb6383bf298d",
+    "pig-pickup.svg": "f802066a8399350eaf2afc5765185a345979d0ff2399eb1880621df21294a46e",
+    "pit-background.svg": "e0859b7352a7bb14832b563d31cf948a1ec06903fc678dfce472a4af4efede97",
+    "pit-foreground.svg": "a46e0d59004c85dce7156a7f1a20e12726cf92cd303b232587abe008d48491fa"
+  },
+  "limitations": [
+    "Museum guide reuses original pixel settler; dynamic Museum costume cast is not converted.",
+    "Pit moving ledges frozen at source initial placement; enemies/ceiling behavior omitted.",
+    "NPC poses static; new dialogue/quest orchestration is authored TypeScript.",
+    "Jamestown ship, flag, bucket, reward NPC and disabled ship hits omitted."
+  ]
+}

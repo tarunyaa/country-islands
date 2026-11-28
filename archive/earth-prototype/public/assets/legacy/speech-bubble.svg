@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="frame" height="42.8px" width="50.1px" viewBox="0 0 50.1 42.8">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 53.6, 125.5)">
+    <use ffdec:characterId="1" height="42.8" transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)" width="50.1" xlink:href="#shape0" />
+  </g>
+  <defs>
+    <g id="shape0">
+      <path d="M-4.5 -121.5 Q-23.75 -126.9 -36.4 -122.6 -47.05 -119.0 -50.85 -109.65 -54.3 -101.25 -50.9 -93.2 -47.45 -84.9 -39.5 -83.7" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.49803922" stroke-width="2.0" />
+    </g>
+  </defs>
+</svg>

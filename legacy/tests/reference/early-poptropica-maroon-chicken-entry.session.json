@@ -1,0 +1,23 @@
+{
+  "recordedAt": "2026-11-27T05:05:09.272Z",
+  "origin": "http://localhost:4184",
+  "appVersion": "fc56e7215c21b4b5",
+  "ruffleVersion": "0.8.0",
+  "sourceArchiveSha256": "9d17bce55743ccef694f6ebb92ade30bfae17073ef1b6c12463e5e66186cc1cd",
+  "guest": "Maroon Chicken",
+  "method": "Original creator, welcome sequence and island-map UI; backup captured from visible Save tools / View backup textarea.",
+  "observed": [
+    "Fresh local origin opened the original title and New Player flow.",
+    "Boy and age selection advanced through the original creator.",
+    "Welcome jump interaction opened the island map.",
+    "More Islands navigation reached the oldest map page.",
+    "Selecting Early Poptropica loaded City2 Main Street.",
+    "The backup lastScene is Early / City2 / gameplay."
+  ],
+  "backup": "early-poptropica-maroon-chicken-entry.save.json",
+  "screenshot": "../../../evidence/early-reference-fresh-main-street.png",
+  "fullQuestCompleted": false,
+  "restoreVerified": false,
+  "inventoryVerified": false,
+  "pairedNativeFidelityVerified": false
+}

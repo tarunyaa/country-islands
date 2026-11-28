@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 2,
+  "boundary": "post-avatar-timeline",
+  "fps": 31,
+  "roomId": "Early/City2",
+  "sourceFiles": [
+    {
+      "path": "scenes/islandEarly/sceneCity2.swf",
+      "sha256": "abed7786d57dbff6f8d0ebecbc87bcf412b05475974f5a925f4b367e1f679b02",
+      "symbols": {
+        "backdrop": 78,
+        "background": 158,
+        "foreground": 182,
+        "blimp": 184,
+        "scene": 185
+      }
+    },
+    {
+      "path": "framework.swf",
+      "sha256": "f02e300deb3917f56b863a30a2609d84403e84311e3c8e1a55bda6f2bfcb3774",
+      "symbols": {
+        "directionalCursor": 55
+      }
+    },
+    {
+      "path": "char.swf",
+      "sha256": "cc47d6e30387483ee2d0b7b5f8e9333b517ec263934b4cf7858e5f0f63058ffa"
+    },
+    {
+      "path": "avatar_head.swf",
+      "sha256": "66520329fda010d52fd7f60a0fca38155225842e0d56fe93277609eaa25a0375"
+    },
+    {
+      "path": "avatar_body.swf",
+      "sha256": "a706fbc991bf44ca7971c5891510387da0e15f6682c0088b13d5c968f024f849"
+    },
+    {
+      "path": "avatarParts/hair/avatar_hair_1.swf",
+      "sha256": "29aa1962056a1ba5c7e8129e1e589e1fe18a9722d5fd6925cd37f8c528aef269"
+    },
+    {
+      "path": "avatarParts/shirt/avatar_shirt_1.swf",
+      "sha256": "68155070b817e56357c06ceb3d04595b0d8c463f4d88af123d817e579036f6fa"
+    },
+    {
+      "path": "avatarParts/pants/avatar_pants_1.swf",
+      "sha256": "e6baadc353e395a0c67780f9837d8265e3faccd54bfe97067803ccb66eaf8696"
+    }
+  ],
+  "initial": {
+    "player": {
+      "x": 982.7,
+      "y": 1255.6,
+      "vx": 0,
+      "vy": 0,
+      "facing": 1,
+      "animation": "idle",
+      "animationLabel": "stand",
+      "animationTick": 2467,
+      "grounded": true,
+      "rotation": 0,
+      "spin": 0,
+      "acceleration": 0,
+      "maxSpeed": 14.633333333333333,
+      "moveDirection": 0,
+      "upHeld": false,
+      "airControl": true,
+      "pendingJump": false,
+      "drag": 0.7,
+      "climbing": false,
+      "ropeId": null,
+      "downHeld": false,
+      "supportIndex": 6,
+      "pushDirection": 0,
+      "initialized": true,
+      "ducking": false,
+      "rolling": false,
+      "dropping": false,
+      "canDrop": false,
+      "bodyScaleY": 1,
+      "mouseX": 236.79999999999995,
+      "mouseY": 40.29958158995828
+    },
+    "camera": {
+      "x": 661,
+      "y": 840
+    }
+  },
+  "frames": [
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 1,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 2,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 3,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 4,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 4,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 4,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 4,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    },
+    {
+      "input": {
+        "x": 982.7,
+        "y": 1335.6,
+        "held": true
+      },
+      "player": {
+        "x": 982.7,
+        "y": 1255.6,
+        "vx": 0,
+        "vy": 0,
+        "facing": 1,
+        "animation": "duck",
+        "animationLabel": "duck",
+        "animationTick": 4,
+        "grounded": true,
+        "rotation": 0,
+        "spin": 0,
+        "acceleration": 0,
+        "maxSpeed": 14.633333333333333,
+        "moveDirection": 0,
+        "upHeld": false,
+        "airControl": true,
+        "pendingJump": false,
+        "drag": 0.7,
+        "climbing": false,
+        "ropeId": null,
+        "downHeld": true,
+        "supportIndex": 6,
+        "pushDirection": 0,
+        "initialized": true,
+        "ducking": true,
+        "rolling": false,
+        "dropping": false,
+        "canDrop": false,
+        "bodyScaleY": 0.5,
+        "mouseX": 0,
+        "mouseY": 80
+      },
+      "camera": {
+        "x": 661,
+        "y": 840
+      }
+    }
+  ]
+}

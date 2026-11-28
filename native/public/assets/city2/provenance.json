@@ -1,0 +1,38 @@
+{
+  "tool": "JPEXS FFDec 26.5.0",
+  "sources": [
+    {
+      "path": "scenes/islandEarly/sceneCity2.swf",
+      "sha256": "abed7786d57dbff6f8d0ebecbc87bcf412b05475974f5a925f4b367e1f679b02",
+      "symbols": {
+        "backdrop": 78,
+        "background": 158,
+        "foreground": 182,
+        "blimp": 184,
+        "scene": 185
+      }
+    },
+    {
+      "path": "framework.swf",
+      "sha256": "f02e300deb3917f56b863a30a2609d84403e84311e3c8e1a55bda6f2bfcb3774",
+      "symbols": {
+        "directionalCursor": 55
+      }
+    }
+  ],
+  "assets": {
+    "backdrop.svg": "5f144bcad09863fb71b7b952f9444625fcf1e10f2213e1ddddc6ed67ec08b02c",
+    "background.svg": "f1945da5623c432f6472501a5462f2fbe15dc0bccc3fabc3871de13567d148d4",
+    "cursor-down-head.svg": "9155726563be60ffb698d79252b33ecb664d40c775db5d55b6a3ae7df84cea8c",
+    "cursor-down.svg": "e2047dd3369b9c0ce89ac396a5a7d09f44fba548a75f57e45453c21c75070f98",
+    "cursor-none-head.svg": "a4ecb793d6b4499010cd822c91b9f8e9029a73f99d8f795ed8f2ad903d6e6eca",
+    "cursor-none.svg": "a4f93aef38b02ac482091f1520cecc02b854639d6346fae273bc4a69303a19ab",
+    "cursor-side-head.svg": "f4b11fe48d9f2094e3990ef112e357f2eb95c144b6d5bc7b60a62c212070bc56",
+    "cursor-side.svg": "04e4f13c953bd9147e7494f03072881d6299b195465cec11a0e3f6006b152db7",
+    "cursor-tail.svg": "b7845d2ce826c9b9780cf0d3d0c901f3f365be38e62dae0a6d823f520915e896",
+    "cursor-up-head.svg": "6c0e25a6cf48ad3e121068c47e877c0ae10f900df62795ab4c85a4c16dae07aa",
+    "cursor-up-tail.svg": "9e77e5d23143b96035c0606187719bbed03d4c738c06a033d3f21f118345bb73",
+    "cursor-up.svg": "c174cde3e35773bd916efddc08051829077fdf6f8e89274c75e304d3fe240cbc",
+    "foreground.svg": "68b0e574af3bb2e6168c5a6262a716fb0bb6bdd09d1b0e55aee9a5a76185fe84"
+  }
+}

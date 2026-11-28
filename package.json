@@ -1,0 +1,11 @@
+{
+  "name": "country-islands-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix native run dev",
+    "build": "npm --prefix native run build",
+    "test": "npm --prefix native test",
+    "preview": "npm --prefix native run preview",
+    "test:legacy": "npm --prefix legacy test"
+  }
+}

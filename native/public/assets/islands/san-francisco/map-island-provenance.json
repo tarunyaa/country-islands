@@ -1,0 +1,19 @@
+{
+  "file": "map-island.svg",
+  "width": 179.8,
+  "height": 182.15,
+  "transparent": true,
+  "sha256": "ee9ea301a377df3851124d23f6706a6f9f7fefe798bd9ad38ecc8c6bf3945bc4",
+  "generator": "tools/create-sf-map-art.mjs",
+  "borrowed": {
+    "source_file": "public/assets/classic-shell/early-island.svg",
+    "source_sha256": "4cc32d34832e59193e9ac8aa8a368f6839ba7ac94a6bc24ad7aceafc01fd3177",
+    "source_swf": "popups/travelmap.swf",
+    "source_swf_sha256": "f4b704bb45d6c4862caf04291431b3c288f3c2b93f8da1daf907a007924585b8",
+    "exported_symbol": "DefineSprite_145 frame1",
+    "geometry_symbol": "Shape 141, nested under DefineSprite_145 → DefineSprite_144 → DefineSprite_142",
+    "reused_geometry": "Six unchanged path elements: three cloud paths, island land fill and outline, and shoreline. Source registration translated to (92.3,104.7). No Early buildings or label reused."
+  },
+  "original_art": "New Ferry Building clock tower, waterfront building, suspension bridge, foreground hill strokes, and SAN FRANCISCO vector pixel lettering. Landmark paths are custom schematic drawings, not traced source-game landmarks.",
+  "license_status": "Derivative asset contains original-game geometry. Original Poptropica rights and unresolved redistribution status retained; private prototype scope."
+}

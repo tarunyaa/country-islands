@@ -1,0 +1,15 @@
+node_modules/
+dist/
+archives/
+.downloads/
+library/
+vendor/
+.cache/
+.derived/
+logs/
+logs/
+evidence/raw/
+evidence/private/
+.env
+.env.*
+!.env.example

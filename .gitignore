@@ -1,0 +1,27 @@
+# Independent local deployment/reference histories stay outside this snapshot.
+**/.git/
+
+# Dependencies, builds and generated diagnostics.
+**/node_modules/
+**/dist/
+**/.cache/
+**/.derived/
+**/.downloads/
+**/logs/
+**/evidence/raw/
+**/evidence/private/
+
+# Downloaded preservation packages and tools are local inputs.
+/legacy/library/
+/legacy/vendor/
+/legacy/archives/
+/flashlib/
+**/flashlib/
+
+# Local machine state and credentials.
+.DS_Store
+*.tar.gz
+.env
+.env.*
+!.env.example
+**/.openai/*.local.*

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "early-city2-super-ghost-2026-11-26",
+  "status": "local-navigation-and-guest-restore-smoke-observed",
+  "purpose": "Actual Stage 1 local movement, navigation and interaction checks; not a completed quest acceptance run",
+  "recordedOn": "2026-11-26",
+  "recordedAt": null,
+  "operator": "Coordinator using the browser's original UI",
+  "evidenceBasis": "Coordinator-reported observations and retained screenshot; no raw timestamped input or network trace attached",
+  "target": {
+    "engine": "AS2",
+    "island": "Early",
+    "room": "City2",
+    "packageIdentity": "https://archive.org/download/poptropica-gamezips/AS2/83e1b5e7-4282-4bbd-868e-dcfa965e4abf.zip",
+    "packageSha256": "9d17bce55743ccef694f6ebb92ade30bfae17073ef1b6c12463e5e66186cc1cd",
+    "entryPoint": "framework.swf",
+    "originalReleaseIdentified": null
+  },
+  "runtime": {
+    "name": "Ruffle",
+    "pinnedVersion": "0.8.0",
+    "versionClassification": "sourceDerived",
+    "runtimeBinarySha256": null,
+    "observedHost": "127.0.0.1",
+    "origin": "http://127.0.0.1:4174",
+    "url": null,
+    "originNote": "Coordinator-reported local test origin; original native POST and clean-root reloads recorded",
+    "deploymentBuildId": null
+  },
+  "browser": {
+    "name": "Codex In-app Browser",
+    "version": null,
+    "viewportCssPixels": {
+      "width": 586,
+      "height": 863
+    },
+    "devicePixelRatio": null,
+    "audioEnabled": true,
+    "chromiumVersion": null,
+    "audioObservation": "Unmuted through the original Ruffle overlay"
+  },
+  "start": {
+    "freshGuestVerified": true,
+    "profile": "Super Ghost",
+    "creationMethod": "Original character-creation UI",
+    "avatarDescription": "Medium brown skin, orange hair, yellow/red striped shirt, gray pants",
+    "roomId": "City2",
+    "position": null,
+    "initialInventory": null,
+    "startingSaveArtifact": null
+  },
+  "observations": [
+    {
+      "classification": "observed",
+      "action": "Create guest through original UI and enter Early Poptropica",
+      "outcome": "Original Early/City2 visible with appearance retained and no recovery warning",
+      "screenshot": "docs/reference/evidence/early-city2-super-ghost.jpg",
+      "screenshotSha256": "063d27cb8401f51578ce7431aa04a7a51625945dbfdefc5e7ae9ce43007850a9"
+    },
+    {
+      "classification": "observed",
+      "action": "Original native POST bootstrap",
+      "fieldsObserved": [
+        "room",
+        "island",
+        "startup_path"
+      ],
+      "room": "City2",
+      "island": "Early",
+      "rawRequestArtifact": null
+    },
+    {
+      "classification": "observed",
+      "action": "Native drag input in City2",
+      "outcome": "Character movement and camera scrolling observed",
+      "timestampedInputLog": null,
+      "measuredMotionValues": null
+    },
+    {
+      "classification": "observed",
+      "action": "Navigate to the clean root /?qa=controls",
+      "outcome": "Super Ghost reloaded in City2 with appearance intact and no recovery warning",
+      "questInventoryOrFlagsCompared": false,
+      "screenshot": null
+    },
+    {
+      "classification": "observed",
+      "action": "Repeated ordinary DOM pointerdown/move/up holds through the local QA panel",
+      "outcome": "Avatar and camera visibly advance right with the original running animation",
+      "timestampedInputLog": null,
+      "measuredMotionValues": null
+    },
+    {
+      "classification": "observed",
+      "action": "Native click on the original right-edge GO RIGHT control in City2",
+      "outcome": "Native POST to /base.php loaded original Early/Jamestown village",
+      "fromRoom": "City2",
+      "toRoom": "Jamestown",
+      "screenshot": "docs/reference/evidence/early-jamestown-super-ghost.jpg",
+      "screenshotSha256": "7b56d58fef61198d60f46e9191005c09b2982d41dfa5a7b14dd9d51bf14d965e",
+      "rawRequestArtifact": null
+    },
+    {
+      "classification": "observed",
+      "action": "UI-exported backup metadata inspected after entering the village",
+      "outcome": "lastScene identifies Early/Jamestown",
+      "lastScene": {
+        "island": "Early",
+        "scene": "Jamestown"
+      },
+      "artifact": null,
+      "note": "Room metadata alone does not prove saved quest progress or successful restoration"
+    },
+    {
+      "classification": "observed",
+      "action": "Click the original pixel pilgrim NPC",
+      "outcome": "Original automatic approach and camera movement, followed by a speech bubble welcoming the player to town",
+      "room": "Jamestown",
+      "dialogueCapture": null,
+      "allThreeMissingObjectRequestsObserved": false
+    },
+    {
+      "classification": "observed",
+      "action": "Open and close the original inventory panel",
+      "outcome": "The empty panel opened and closed",
+      "questItemCollectionOrUseTested": false
+    },
+    {
+      "classification": "observed",
+      "action": "Choose Restore backup in the visible UI and import the actual prior UI-exported village backup",
+      "sourceArtifact": "evidence/private/super-ghost-village.json",
+      "outcome": "UI reported Backup restored; clean root / loaded original Jamestown with the same Super Ghost appearance",
+      "screenshot": "docs/reference/evidence/early-local-restore-jamestown.jpg",
+      "screenshotSha256": "12ca111bd5fb994aa228d251a6752d1accb9e4b2fe48bead2dd0926b20bc7a0c",
+      "questItemOrCompletionStateCompared": false
+    },
+    {
+      "classification": "observed",
+      "action": "Reload the root after restoring the village backup",
+      "outcome": "Jamestown and the same avatar appearance retained; only the Ruffle unmute overlay appeared",
+      "questItemOrCompletionStateCompared": false,
+      "screenshot": "docs/reference/evidence/early-local-restore-reload.jpg",
+      "screenshotSha256": "599c16eade6ff0a8a662ce0688d13b3f9c69d8553196121306cadc41ae914fba"
+    },
+    {
+      "classification": "observed",
+      "action": "Native click on the original well, then rope descent and swimming",
+      "outcome": "Original Early/Balance loaded; rope descent and swimming observed; no item picked up",
+      "room": "Balance",
+      "itemPickupObserved": false,
+      "measuredMotionValues": null,
+      "jumpParityMeasured": false
+    }
+  ],
+  "saveExport": {
+    "status": "ui-export-observed",
+    "artifact": "evidence/private/super-ghost-working.json",
+    "artifactExists": true,
+    "gitIgnoredVerified": true,
+    "publication": "Private ignored file; contents not published",
+    "importRoundTrip": "guest-appearance-and-Jamestown-smoke-pass; quest-state-not-tested",
+    "normalReload": "avatar-and-room-retained-before-and-after-restore; quest-state-not-tested"
+  },
+  "route": {
+    "sourceChecklist": "docs/reference/EARLY-POPTROPICA-PLAYTHROUGH.md",
+    "checkpointRecords": [
+      {
+        "checkpoint": "EP00",
+        "status": "partial",
+        "classification": "observed",
+        "roomId": "Jamestown",
+        "visibleOutcome": "Village reached and first settler welcome dialogue observed; all three missing-object requests remain unverified",
+        "questFlagsIfExposed": null,
+        "screenshot": "docs/reference/evidence/early-jamestown-super-ghost.jpg"
+      },
+      {
+        "checkpoint": "EP01",
+        "status": "partial",
+        "classification": "observed",
+        "roomId": "Balance",
+        "visibleOutcome": "Native well entry, rope descent and swimming observed; Glow Stick pickup not observed",
+        "questFlagsIfExposed": null,
+        "screenshot": null
+      }
+    ],
+    "note": "Village welcome and well traversal are partial checks; missing-object requests and every quest-item checkpoint remain unverified"
+  },
+  "remainingChecks": [
+    "Remaining quest traversal and room transitions",
+    "Quest-item collection and functional inventory",
+    "Quest-state persistence after normal reload",
+    "Intermediate quest save and resumed interaction",
+    "All three object transfers and medallion award",
+    "Persisted completion and duplicate-award check",
+    "Private hosted build gameplay and persistence",
+    "Quest-item and completed-state UI export/import round-trip"
+  ],
+  "diagnostics": {
+    "consoleInspectionRecorded": false,
+    "requiredResourceFailures": null,
+    "optionalResourceFailures": null,
+    "note": "No clean-console or clean-network claim is made"
+  },
+  "completion": {
+    "stage1Gate": "incomplete",
+    "fullQuest": "incomplete; village welcome and partial well traversal only",
+    "medallion": "not-observed",
+    "reloadPersistence": "guest appearance and room retained, including after restore; quest-state-not-tested",
+    "restorePersistence": "guest-appearance-and-Jamestown-smoke-pass; quest-state-not-tested",
+    "historicalPlayerComparison": "not-performed"
+  },
+  "saveRestore": {
+    "status": "guest-appearance-and-room-smoke-pass",
+    "sourceArtifact": "evidence/private/super-ghost-village.json",
+    "sourceWasPriorUiExport": true,
+    "gitIgnoredVerified": true,
+    "method": "Visible Restore backup file chooser",
+    "uiStatusObserved": "Backup restored",
+    "cleanRootAfterImport": "/",
+    "restoredRoom": "Jamestown",
+    "avatarAppearanceRetained": true,
+    "subsequentRootReloadRetainedRoomAndAvatar": true,
+    "questItemOrCompletionStateCompared": false,
+    "publication": "Private ignored backup; contents not published"
+  }
+}

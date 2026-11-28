@@ -1,0 +1,53 @@
+{
+  "recordedOn": "2026-11-26",
+  "sources": [
+    {
+      "id": "phb-early-guide",
+      "title": "Early Poptropica Island Guide",
+      "author": "Slanted Fish; credited contributors Super Thunder, Invisible Ring, HPuterpop",
+      "url": "https://poptropi.ca/island-help/early-poptropica/",
+      "readOn": "2026-11-26",
+      "role": "First-person written gameplay route and diagrams; guide-derived rather than measured current build.",
+      "supports": [
+        "EP00-EP03 route",
+        "dark-room directions",
+        "location/item display labels"
+      ],
+      "observedInSelectedBuild": false
+    },
+    {
+      "id": "aid-early-guide",
+      "title": "Early Poptropica Island Guide",
+      "author": "Lone Rider",
+      "url": "https://poptropicanaid.wordpress.com/island-walkthroughs/early-poptropica-guide/",
+      "readOn": "2026-11-26",
+      "role": "First-person written guide; search-returned page text inspected, direct fetch unavailable.",
+      "supports": [
+        "EP04-EP09 upper-world route, jet pack and return sequence"
+      ],
+      "observedInSelectedBuild": false
+    },
+    {
+      "id": "staff-tour",
+      "title": "Early Poptropica Island Tour",
+      "author": "Poptropica Staff",
+      "url": "https://www.coolmathgames.com/0-poptropica/island-tour/early-poptropica-island",
+      "publishedOn": "2024-02-02",
+      "readOn": "2026-11-26",
+      "role": "Official setting/synopsis only; not evidence of selected AS2 compatibility.",
+      "supports": [
+        "setting"
+      ],
+      "observedInSelectedBuild": false
+    },
+    {
+      "id": "historical-video-uninspected",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=orBwmgmT-uk",
+      "readOn": null,
+      "role": "Candidate from project README; research fetch failed; not inspected, no timing or fidelity claims supported.",
+      "supports": [],
+      "observedInSelectedBuild": false
+    }
+  ]
+}
