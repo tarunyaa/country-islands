@@ -5,6 +5,9 @@ and original country islands. The active game connects four Early Poptropica
 rooms and one San Francisco landing street through the same world map, blimp,
 character, backpack and browser guest save.
 
+**Handing this project to another model? Start with [HANDOFF.md](HANDOFF.md)**
+for the goal, current state, implementation plan, screenplay and resource catalog.
+
 [Play the private game](https://classic-native-city2.sugarystrawberry6.chatgpt.site/).
 San Francisco currently includes Sam's introduction and a Festival Pass. The
 other districts and the full [Out of Memory story](docs/islands/SAN-FRANCISCO-PLOT.md)

@@ -2,6 +2,12 @@
 
 Updated November 27, 2026.
 
+For the consolidated model handoff, next SF stages, screenplay and resource
+links, start at [HANDOFF.md](../HANDOFF.md). The original classic
+landing/creator/introduction was requested after the cleanup but has not been
+implemented; the native title remains simplified. The handoff update changes
+documentation only.
+
 ## Workspace cleanup and integrated native shell
 
 The active game is now `native/`; the preserved Flash/Ruffle reference is
@@ -89,7 +95,7 @@ slice; the rest of SF awaits the user's visual review.
 
 ## Retired SF implementation — rejected presentation
 
-The new default native adventure implements the approved recursive
+The retired standalone native adventure implemented the approved recursive
 self-improvement story across seven connected rooms: Ferry Building waterfront,
 Mission alley, repair workshop, Golden Gate pavilion, Pier 33, Alcatraz approach
 and fictional exhibition annex. It includes original SVG scenery/NPCs/items,

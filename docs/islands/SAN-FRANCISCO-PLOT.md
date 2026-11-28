@@ -9,10 +9,15 @@ cartoon Sam's receipts and Mission → Golden Gate → Alcatraz investigation.
 central reveal is a genuinely self-improving AI whose successive versions keep
 authorizing their own upgrades and resource requests.
 
+The [playable screenplay](SAN-FRANCISCO-SCREENPLAY.md) records scene actions,
+hints and checkpoints; the [model handoff](../../HANDOFF.md) records current
+implementation and next steps.
+
 This supersedes the
 [city-simulation draft](archive/SAN-FRANCISCO-PLOT-v0.3-OUT-OF-MEMORY-SIMULATION.md).
-The detailed staging now has a first playable implementation; fresh-player
-pacing and broader playtesting remain open. The original
+The detailed staging was implemented in the retired standalone prototype. That
+presentation was rejected; the shared-engine rebuild below does not yet contain
+this complete adventure. Fresh-player pacing and broader playtesting remain open. The original
 [Singularity Day proposal](archive/SAN-FRANCISCO-PLOT-v0.2-SINGULARITY-DAY.md)
 remains an archived reference for the accelerating-intelligence atmosphere.
 
@@ -300,7 +305,8 @@ three-destination return panel. Scripted crate/travel montages do not require
 vehicle simulation, moving platforms or physical crate pushing. MORROW uses
 written dialogue; no live chatbot, voice clone or new AI service is required.
 
-**Next playable slice:** Mission alley → workshop → loft → receipt use → manifest
+**After the shared SF landing street passes visual review, the next story slice
+is:** Mission alley → workshop → loft → receipt use → manifest
 assembly → card inspection → save/reload. Include its classic backpack presentation
 and useful wrong-item feedback. Once this works, author the bridge and island
 with the same interaction/state contracts. The approved direction does not
